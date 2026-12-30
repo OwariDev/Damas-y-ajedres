@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "damas",
+      "name": "Damas y Ajedrez / Checkers & Chess",
+      "version": "0.8.2",
+      "description": "Bilingual checkers & chess: PvP or vs a mini AI in three difficulties, mandatory captures, full chess rules, drawn in code.",
+      "devices": [
+        "X4 Pro"
+      ],
+      "category": "games",
+      "package": "https://github.com/OwariDev/Damas-y-ajedres/releases/latest/download/damas.xtapp",
+      "icon": "publish/icon-512.png",
+      "screenshots": [
+        "publish/screenshots/en-1-menu.png",
+        "publish/screenshots/en-2-chess.png",
+        "publish/screenshots/en-3-checkers.png",
+        "publish/screenshots/es-1-menu.png"
+      ],
+      "homepage": "https://github.com/OwariDev/Damas-y-ajedres",
+      "license": "MIT"
+    }
+  ]
+}
